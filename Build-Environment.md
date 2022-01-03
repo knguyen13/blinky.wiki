@@ -1,0 +1,1 @@
+todo: write guide on how to build and flash code onto device.
