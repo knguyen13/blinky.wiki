@@ -1,1 +1,1 @@
-0.1.0.0 - initial release
+0.1.0 - pre-release; development ready.
