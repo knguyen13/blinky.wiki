@@ -10,7 +10,7 @@
 
 4. Connect [MPLAB PICkit 4](https://www.microchip.com/en-us/development-tool/PG164140) to device.
 ### **Build source code**
-   1.Select Build -> Build Solution
+   1. Select Build -> Build Solution
 ### **Flash onto device**
    - Select Debug -> Start Without Debugging
 ### **Adding New Components**
