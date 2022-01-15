@@ -13,7 +13,7 @@
    - Select Build -> Build Solution.
 #### **Flash onto device:**
    - Select Debug -> Start Without Debugging.
-#### **Adding New Components:**
+#### **Add New Components:**
    1. Select Project -> Add Existing Item.
    2. Select File to Add.
    3. Select Add As Link.
