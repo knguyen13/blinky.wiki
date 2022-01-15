@@ -12,7 +12,7 @@
 ### **Build source code**
    1. Select Build -> Build Solution
 ### **Flash onto device**
-   - Select Debug -> Start Without Debugging
+   1. Select Debug -> Start Without Debugging
 ### **Adding New Components**
 
 ## **cmake**
