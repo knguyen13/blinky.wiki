@@ -13,6 +13,6 @@
 
 6) Select Debug -> Start Without Debugging to flash onto device.
 
-### Cmake
+### cmake
 TBD
 
