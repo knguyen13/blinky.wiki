@@ -1,4 +1,4 @@
-## Microchip Studios
+### Microchip Studios
 #### **Setup:**
 1. Install [Microchip/Atmel Studios 7](https://www.microchip.com/content/dam/mchp/documents/parked-documents/as-installer-7.0.2542-web.exe).
 
