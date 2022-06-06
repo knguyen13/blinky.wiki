@@ -4,7 +4,7 @@ __________
    1. Install [astyle](https://cppcheck.sourceforge.io/).
 
    2. Add path to astyle.exe to environment variables.
-__________
+
 #### **Usage:**
    - Run astyle.sh script.
 
@@ -15,7 +15,7 @@ __________
    1. Install [cppcheck](https://cppcheck.sourceforge.io/).
 
    2. Add path to cppcheck.exe to environment variables.
-__________
+
 #### **Usage:**
    - Run cppcheck.sh script.
 
@@ -30,7 +30,7 @@ __________
    1. Install [Doxygen](https://www.doxygen.nl/download.html).
 
    2. Add path to doxygen.exe to environment variables.
-__________
+
 #### **Usage:**
    - Run doc.sh script.
 
