@@ -37,6 +37,6 @@ __________
    - Run doc.sh script.
 
 __________
-### **V. cmake**
+### **V. Meta-build System - cmake**
 __________
 TBD
