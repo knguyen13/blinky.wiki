@@ -1,5 +1,5 @@
 __________
-### **I. Code Formatter - astyle**
+### **I. Code Formatter - Artistic Style**
 __________
 #### **Setup:**
    1. Install [astyle](https://cppcheck.sourceforge.io/).
